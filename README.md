@@ -1,7 +1,5 @@
 # code-switching-codesaviours-si26-tehreem
 
-# Code-Switching Language Identification
-
 A language identification model that detects the language of code-switched text, particularly mixed **English, Urdu, and Roman Urdu** sentences.
 
 ## Problem
